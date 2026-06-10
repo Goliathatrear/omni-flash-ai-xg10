@@ -1,4 +1,4 @@
-# 
+# Seguro Omni Flash herramientas. Con protección de privacidad y código abierto — optimizado para el máximo rendimiento y eficiencia.
 
 
 
